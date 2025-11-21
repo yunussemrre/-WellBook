@@ -1,0 +1,21 @@
+# .NET Core
+[Bb]in/
+[Oo]bj/
+appsettings.Development.json
+*.user
+*.suo
+*.sln.docstates
+
+# Node.js
+node_modules/
+dist/
+.npm/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# IDE/Editor specific
+.vscode/
+.idea/2
